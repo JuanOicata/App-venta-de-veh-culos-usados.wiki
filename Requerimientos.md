@@ -1,5 +1,9 @@
-| Requerimiento          | Correo                        | Rol            |
-|------------------------|------------------------------|----------------|
-| Juan Esteban Oicata  | [jeotoicata@gmail.com](mailto:jeotoicata@gmail.com)  | Desarrollador   |
-| Juan Pablo Villareal             | [juanpacris7@gmail.com](mailto:juanpacris7@gmail.com)  | Desarrollador   |
+| Requerimiento          | Descripción                 |
+|------------------------|------------------------------|
+| Registro de vehículos  |   |
+| Búsqueda de vehículos |   |
+| Descripción de vehículos |   |
+| catalogo de vehículos |   |
+| Persistencia de los vehículos registrados |   |
+| Registro de clientes |   |
 
