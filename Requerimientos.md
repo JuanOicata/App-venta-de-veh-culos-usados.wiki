@@ -1,5 +1,5 @@
-| Requerimiento          | Descripción                 |
-|------------------------|------------------------------|
+| Requerimiento          | Descripción                 | Rol | Usuario Funcional | 
+|------------------------|------------------------------| -----| ----------------|
 | Registro de vehículos  |   |
 | Búsqueda de vehículos |   |
 | Descripción de vehículos |   |
