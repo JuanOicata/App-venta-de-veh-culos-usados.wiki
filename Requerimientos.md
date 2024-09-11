@@ -6,6 +6,6 @@
 | RQ-04 |catalogo de vehículos(falta descripción)   | |Usuarios |
 | RQ-05 | Sistema de pago (falta descripción)  | |Usuarios |
 | RQ-06 | Interacción entre Comprador y Vendedor(falta descripción)  | |Usuarios |
-| RQ-07 |   | |Usuarios |  |Usuarios|
+| RQ-07 | El usuario vendedor podrá subir los vehículos deseados  | | |  |Usuarios|
 | Registro de clientes |   | |Usuarios|
 
