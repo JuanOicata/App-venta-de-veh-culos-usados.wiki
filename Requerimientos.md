@@ -9,3 +9,8 @@
 | RQ-07 | El usuario vendedor podrá subir los vehículos deseados(falta descripción) | |Usuarios|
 | RQ-08 |  | |Usuarios|
 
+
+
+
+No funcionales
+
