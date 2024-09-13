@@ -4,7 +4,7 @@
 
 | Campo            | Información                                                                                               |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | El usuario puede visualiza los datos del auto tales como marca, kilometraje, año y precio. Adicionalmente listará el listado de las canciones visualizando nombre, autor y tiempo. La Lista debe estar ordenada por año del álbum de menor a mayor.                                                                                     |
+| **Autor**        | El usuario puede ingresar los datos solicitados para el registro de usuario tales como: Nombre, Cedula y una contraseña|                                                  |
 | **Nombre**       | Registro de usuarios                                                                                |
 | **Descripción**  |  |
 | **Datos entrada**| N/A                                                                                                       |
