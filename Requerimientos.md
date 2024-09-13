@@ -1,6 +1,6 @@
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
-| RQ-01 | Los usuarios que hagan ingreso a la app podrán hacer su registro y podrán tanto comprar como vender vehículos al hacerlo se le solicitarán datos como son: Nombre, Cedula y una contraseña segura de esta manera su perfil quedará creado en la app  | | Usuarios |
+| RQ-01 | Los usuarios que hagan ingreso a la app podrán hacer su registro y podrán tanto comprar como vender vehículos, al hacerlo se le solicitarán datos como son: Nombre, Cedula y una contraseña segura de esta manera su perfil quedará creado en la app  | | Usuarios |
 | RQ-02 | Para el registro del auto que se desea vender al usuario se le requerirá hacer publicación de los siguientes datos: Marca, Modelo, Año de fabricación, Kilometraje, Precio, Descripción, Foto del vehículo| |Usuarios |
 | RQ-03 |Cuando un carro este registrado, el vehículo será visible para todos los usuarios de la app que deseen observar dicho automóvil y sus especificaciones, además los vendedores tendrán la oportunidad las veces que lo quieran actualizar o eliminar la información de sus publicaciones igual manera los vendedores tendrán la posibilidad de visualizar las ventas que han generado en la app y los detalles de dichos procedimientos.  | |Usuarios |
 | RQ-04 | Los usuarios podrán explorar todos los vehículos disponibles con un diseño atractivo que muestre las imágenes y detalles principales de acuerdo a la descripción que haya hecho el vendedor del vehículo. También la app tiene una función de filtro; que si desea utilizarla  puede hacer una búsqueda más a detalle de lo que desea, esta se hará por: Marca, Modelo, Año, Estado, Rango de precios | |Usuarios |
@@ -16,7 +16,6 @@ No funcionales
 
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
-| RQN-01 | El sistema debe garantizar que solo usuarios autenticados puedan realizar operaciones como la compra, venta o modificación de vehículos. | | Usuarios |
-| RQN-02 | Persistencia de datos de vehículos subidos(falta descripción)  | |Usuarios |
-| RQN-03 | Descripción de vehículos(falta descripción)  | |Usuarios |
+| RQN-01 | El sistema garantizara que solo usuarios autenticados puedan realizar operaciones como la compra, venta o modificación de vehículos esto deacuerdo al registro inicial. | | Usuarios |
+| RQN-02 | La app garantizara la persistencia de todos los datos relacionados con los vehículos subidos a la plataforma. Esto incluye los datos de marca, modelo, año de fabricación, kilometraje, precio, descripción  | |Usuarios |
 
