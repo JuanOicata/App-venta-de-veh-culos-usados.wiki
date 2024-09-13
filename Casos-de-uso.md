@@ -21,7 +21,7 @@
 
 | Actor   | Sistema                                                                                       |
 |---------|------------------------------------------------------------------------------------------------|
-| 1. Hace click sobre el nombre del álbum | 2. Se consulta en la persistencia los datos del álbum  |
+| 1. Hace click sobre el auto elegido | 2. Se consulta en la persistencia los datos del álbum  |
 |         | 3. Se carga en la pantalla la información del álbum y sus canciones                             |
 
 ---
