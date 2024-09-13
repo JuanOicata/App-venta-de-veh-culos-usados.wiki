@@ -16,7 +16,7 @@ No funcionales
 
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
-| RQN-01 | Persistencia de datos de Registro de usuario(falta descripción)  | | Usuarios |
+| RQN-01 | El sistema debe garantizar que solo usuarios autenticados puedan realizar operaciones como la compra, venta o modificación de vehículos. | | Usuarios |
 | RQN-02 | Persistencia de datos de vehículos subidos(falta descripción)  | |Usuarios |
 | RQN-03 | Descripción de vehículos(falta descripción)  | |Usuarios |
 
