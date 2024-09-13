@@ -1,2 +1,8 @@
-| Código  | Descripción                 | Rol | Usuario Funcional | 
-|------------------------|------------------------------| -----| ----------------|
+| Casos| Información |
+|------|-------------| 
+| Autor|
+| Nombre|
+| Descripción|
+| Datos de entrada|
+| Datos de salida|
+| |
