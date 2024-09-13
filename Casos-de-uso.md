@@ -4,14 +4,14 @@
 
 | Campo            | Información                                                                                               |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                       |
+| **Autor**        | El usuario puede visualiza los datos del auto tales como marca, kilometraje, año y precio. Adicionalmente listará el listado de las canciones visualizando nombre, autor y tiempo. La Lista debe estar ordenada por año del álbum de menor a mayor.                                                                                     |
 | **Nombre**       | Registro de usuarios                                                                                |
 | **Descripción**  |  |
 | **Datos entrada**| N/A                                                                                                       |
 | **Datos salida** |              |
 | **Actor**        | Usuario                                                                                                   |
-| **Requerimiento base** | RQ01                                                                                               |
-| **Precondiciones** | Existencia del álbum                                                                                   |
+| **Requerimiento base** | RQ-04                                                                                               |
+| **Precondiciones** |                                                                                    |
 | **Postcondiciones** | N/A                                                                                                   |
 | **Mockup**       | N/A                                                                                                       |
 
