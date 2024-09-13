@@ -4,11 +4,11 @@
 
 | Campo            | Información                                                                                               |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | @Vinni - 26/08/2014                                                                                       |
+| **Autor**        |                                                                                       |
 | **Nombre**       | Ver información del álbum                                                                                 |
-| **Descripción**  | El usuario puede visualizar los datos del álbum tales como nombre, autor o autores, año y empresa de discos. Adicionalmente listará el listado de las canciones visualizando nombre, autor y tiempo. La lista debe estar ordenada por año del álbum de menor a mayor. |
+| **Descripción**  |  |
 | **Datos entrada**| N/A                                                                                                       |
-| **Datos salida** | Nombre álbum, autor o autores, año, empresa discos, listado de discos (nombre, autor y tiempo)             |
+| **Datos salida** |              |
 | **Actor**        | Usuario                                                                                                   |
 | **Requerimiento base** | RQ01                                                                                               |
 | **Precondiciones** | Existencia del álbum                                                                                   |
