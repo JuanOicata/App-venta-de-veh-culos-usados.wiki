@@ -5,7 +5,7 @@
 | Campo            | Información                                                                                               |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                       |
-| **Nombre**       | Ver información del álbum                                                                                 |
+| **Nombre**       | Registro de usuarios                                                                                |
 | **Descripción**  |  |
 | **Datos entrada**| N/A                                                                                                       |
 | **Datos salida** |              |
