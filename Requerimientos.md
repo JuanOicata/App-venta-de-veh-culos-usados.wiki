@@ -16,7 +16,7 @@ No funcionales
 
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
-| RQN-01 | Registro de usuario(falta descripción)  | | Usuarios |
-| RQN-02 | Búsqueda de vehículos(falta descripción)  | |Usuarios |
+| RQN-01 | Persistencia de datos de Registro de usuario(falta descripción)  | | Usuarios |
+| RQN-02 | Persistencia de datos de vehículos subidos(falta descripción)  | |Usuarios |
 | RQN-03 | Descripción de vehículos(falta descripción)  | |Usuarios |
 
