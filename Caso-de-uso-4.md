@@ -3,11 +3,11 @@
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
 | **Nombre**       | Vista de los vehículos                                                                                      |
-| **Descripción**  | El usuario podrá ver los diferentes vehículos subidos en la app, y podrá ver sus distintas caracteristicas |
+| **Descripción**  | El usuario comprador elige un método de pago que desee. |
 | **Datos entrada**| N/A                   |                                                          
 | **Datos salida** | N/a |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-04                                                                                              |
-| **Precondiciones** | Tener una cuenta registrada                                                      |                                       
+| **Precondiciones** | El comprador debe estar registrado y haber seleccionado el vehiculo que desea adquirir                                                    |                                       
 | **Postcondiciones** | N/A  |                                                             
 | **Mockup**       | N/A (pa´despues)                                                                                         |
