@@ -2,10 +2,10 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Subida de vehículos                                                                                      |
-| **Descripción**  | El usuario podrá hacer la compra del vehículo deseado, en la cual se pedirán datos del método de pago |
-| **Datos entrada**| Numero de cuenta y datos de la tarjeta                   |                                                          
-| **Datos salida** | Se quitara el vehículo comprado y se borraran los datos del mismo |
+| **Nombre**       | Vista de los vehículos                                                                                      |
+| **Descripción**  | El usuario podrá ver los diferentes vehículos subidos en la app, y podrá ver sus distintas caracteristicas |
+| **Datos entrada**| N/A                   |                                                          
+| **Datos salida** | N/a |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-05                                                                                              |
 | **Precondiciones** | Tener una cuenta registrada                                                      |                                       
