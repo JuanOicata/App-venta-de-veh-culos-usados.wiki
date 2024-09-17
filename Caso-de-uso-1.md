@@ -15,5 +15,7 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| **Autor**        |        |       
+| Llena los datos de registro|        |       
+|                  |Al ingresar se persisten los datos y se crea el usuario |
 
+ 
