@@ -12,6 +12,8 @@
 | **Postcondiciones** | El usuario podrá ingresar con su cuenta creada                                                        |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
+**Flujo**
+---
 
 | Actor            | Sistema|
 |------------------|--------|
