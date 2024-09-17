@@ -17,7 +17,7 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| Llena los datos de registro|        |       
-|                  |Al ingresar se persisten los datos y se crea el usuario |
+| El usuario llena el campo de nombre y contraseña|        |       
+| El usuario oprime el botón de registrar |Se guardan los datos y se crea el usuario |
 
  
