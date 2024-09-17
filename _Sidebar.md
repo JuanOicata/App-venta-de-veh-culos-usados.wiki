@@ -1,7 +1,7 @@
 [Home](Home)
 
 ## Modelo Conceptual
-[Descripción del Proyecto](Descripción-del-Proyecto)
+[Enunciado](Enunciado)
 [Modelo Conceptual](Modelo-Conceptual)
 ## Analisis
 [Requerimientos](Requerimientos)
