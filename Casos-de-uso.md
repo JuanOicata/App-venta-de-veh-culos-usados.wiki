@@ -12,6 +12,12 @@
 | **Postcondiciones** | El usuario podrá ingresar con su cuenta creada                                                        |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
+
+| Actor            | Sistema|
+|------------------|--------|
+| **Autor**        |        |       
+
+
 ---
 
 
