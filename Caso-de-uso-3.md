@@ -7,7 +7,7 @@
 | **Datos entrada**| N/A                   |                                                          
 | **Datos salida** | N/a |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-05                                                                                              |
+| **Requerimiento base** | RQ-04                                                                                              |
 | **Precondiciones** | Tener una cuenta registrada                                                      |                                       
-| **Postcondiciones** | Se quitara el vehículo comprado y se borraran los datos del mismo  |                                                             
+| **Postcondiciones** | N/A  |                                                             
 | **Mockup**       | N/A (pa´despues)                                                                                         |
