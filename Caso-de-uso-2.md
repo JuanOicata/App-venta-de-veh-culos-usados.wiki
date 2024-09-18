@@ -1,13 +1,13 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Subida de vehículos                                                                                      |
-| **Descripción**  | El usuario puede ingresar los datos solicitados para el registro de vehículos tales como: Marca, Modelo, Año de fabricación, Kilometraje, Precio, Descripción, Foto del vehículo|
-| **Datos entrada**| Marca, Modelo, Año de fabricación, Kilometraje, Precio, Descripción, Foto del vehículo                   |                                                          
+| **Nombre**       | Compra de Vehiculo                                                                                    |
+| **Descripción**  | El usuario registrado como comprador puede hacer la adquisición de su vehículo al seleccionar el que desea |
+| **Datos entrada**| N/A                 |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** | Tener una cuenta registrada e información del auto                                                     |                                       
+| **Precondiciones** | Tener una cuenta registrada y vehiculo deseado                                                     |                                       
 | **Postcondiciones** | Los datos del vehículo se registraran                                                                 |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
