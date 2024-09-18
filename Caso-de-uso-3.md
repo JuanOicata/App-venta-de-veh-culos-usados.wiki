@@ -7,7 +7,7 @@
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** |                                                 |                                       
+| **Precondiciones** |El usuario debe estar registrado en la app                                                |                                       
 | **Postcondiciones** |                                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
@@ -16,5 +16,5 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| El usuario Selecciona el vehículo deseado|        |       
-| El usuario revisa la información, incluyendo características, precio y disponibilidad. |El usuario confirma la compra |
+| 1.El usuario Selecciona el vehículo deseado|        |       
+| 2.El usuario revisa la información, incluyendo características, precio y disponibilidad. |3.El usuario confirma la compra |
