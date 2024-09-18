@@ -1,13 +1,20 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Subida de vehículos                                                                                      |
+| **Nombre**       | Compra de Vehiculo                                                                                    |
 | **Descripción**  | |
-| **Datos entrada**| Marca, Modelo, Año de fabricación, Kilometraje, Precio, Descripción, Foto del vehículo                   |                                                          
+| **Datos entrada**| El usuario registrado como comprador puede hacer la adquisición de su vehículo al seleccionar el que desea            |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** | Tener una cuenta registrada e información del auto                                                     |                                       
-| **Postcondiciones** | Los datos del vehículo se registraran                                                                 |
+| **Precondiciones** |                                                 |                                       
+| **Postcondiciones** |                                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
+**Flujo**
+---
+
+| Actor            | Sistema|
+|------------------|--------|
+| El usuario Selecciona el vehículo deseado|        |       
+| El usuario revisa la información, incluyendo características, precio y disponibilidad. |El usuario confirma la compra |
