@@ -17,7 +17,7 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| El usuario llena el campo de nombre y contraseña|        |       
-| El usuario oprime el botón de iniciar sesión | Se abre la ventana de compra/venta |
+|1. El usuario llena el campo de nombre y contraseña|        |       
+|2. El usuario oprime el botón de iniciar sesión |3. Se abre la ventana de compra/venta |
 
  
