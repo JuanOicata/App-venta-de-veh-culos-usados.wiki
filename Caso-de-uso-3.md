@@ -1,9 +1,9 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Compra de Vehiculo                                                                                    |
-| **Descripción**  | |
-| **Datos entrada**| El usuario registrado como comprador puede hacer la adquisición de su vehículo al seleccionar el que desea            |                                                          
+| **Nombre**       | Compra de Vehiculó                                                                                    |
+| **Descripción**  | El usuario puede hacer la adquisición de su vehículo al seleccionar el que desea |
+| **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-02                                                                                              |
