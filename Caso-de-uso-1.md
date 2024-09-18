@@ -20,4 +20,11 @@
 | 1.El usuario llena el campo de nombre y contraseña|        |       
 | 2.El usuario oprime el botón de registrar |3.Se guardan los datos y se crea el usuario |
 
+**Excepciones**
+
+| Paso    | Solución|
+|------------------|--------|
+| 1.El usuario llena el campo de nombre y contraseña|        |
+|                  |                           |
+
  
