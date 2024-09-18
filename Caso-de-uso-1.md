@@ -24,7 +24,7 @@
 
 | Paso    | Solución|
 |------------------|--------|
-| 1.El usuario llena el campo de nombre y contraseña|        |
-|                  |                           |
+|                  |        |
+|  Al intentar registrarse, el usuario esta repetido | Generara un mensaje avisando del error |
 
  
