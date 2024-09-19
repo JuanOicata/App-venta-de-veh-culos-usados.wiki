@@ -11,3 +11,13 @@
 | **Precondiciones** | El comprador debe estar registrado y haber seleccionado el vehículo que desea adquirir      |                                                |                                       
 | **Postcondiciones** | N/A  |                                                             
 | **Mockup**       | N/A (pa´despues)      
+
+
+
+**Flujo**
+---
+
+| Actor            | Sistema|
+|------------------|--------|
+| 1.El usuario selecciona un vehículo para comprar. |        |       
+| 2.El usuario revisa la información, incluyendo características, precio y disponibilidad. |3.El usuario confirma la compra |
