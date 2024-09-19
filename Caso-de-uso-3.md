@@ -7,7 +7,7 @@
 | **Datos entrada**|                                                                                                          |
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-0 (falta)                                                                                       |
+| **Requerimiento base** | RQ-07                                                                                       |
 | **Precondiciones** | N/A                                                                                                    |
 | **Postcondiciones** | El usuario podrá ir a cualquiera de las 2 ventanas                                                    |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
