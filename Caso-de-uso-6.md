@@ -1,7 +1,7 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Registro de Vehículo para la venta                                                                                    |
+| **Nombre**       | Registrar Vehículo para la venta                                                                                    |
 | **Descripción**  |  Permite a un usuario registrar un vehículo para la venta dando la info como Marca, Modelo, Año, Kilometraje, Precio, Descripción, y carga una foto del vehículo..     |
 | **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
@@ -16,5 +16,5 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario vendedor ingresa el vehiculo con la informacion  |        |       
+| 1.El usuario vendedor ingresa el vehículo con la información  |        |       
 | 2.El usuario revisa la información, incluyendo características. |3.El usuario selecciona Publicar |
