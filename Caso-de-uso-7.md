@@ -1,13 +1,13 @@
-| Campo            | Información                                                                                              |
+
+ Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Compra de Vehiculo                                                                                    |
-| **Descripción**  | El usuario registrado como comprador puede hacer la adquisición de su vehículo al seleccionar el que desea |
-| **Datos entrada**| N/A                 |                                                          
-| **Datos salida** | N/A            |
+| **Nombre**       | Vista de los vehículos                                                                                      |
+| **Descripción**  | El usuario comprador elige un método de pago que desee. |
+| **Datos entrada**| N/A                   |                                                          
+| **Datos salida** | N/a |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** | Tener una cuenta registrada y vehiculo deseado                                                     |                                       
-| **Postcondiciones** | Los datos del vehículo se registraran                                                                 |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
-
+| **Requerimiento base** | RQ-04                                                                                              |
+| **Precondiciones** | El comprador debe estar registrado y haber seleccionado el vehículo que desea adquirir      |                                                |                                       
+| **Postcondiciones** | N/A  |                                                             
+| **Mockup**       | N/A (pa´despues)      
