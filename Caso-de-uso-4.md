@@ -1,12 +1,12 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Exploración de Vehiculó                                                                                    |
-| **Descripción**  | Permite a los usuarios explorar y buscar vehículos disponibles.|
+| **Nombre**       | Exploración de Vehículos                                                                                    |
+| **Descripción**  | Los usuarios podrán explorar y buscar vehículos disponibles, en los cuales se verán sus distintas características.|
 | **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-02                                                                                              |
+| **Requerimiento base** | RQ-03                                                                                              |
 | **Precondiciones** |El usuario debe estar registrado en la app                                                 |                                       
 | **Postcondiciones** |                                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
