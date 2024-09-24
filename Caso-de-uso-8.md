@@ -1,6 +1,6 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        | Juan/Esteban                                                                                                         |    
 | **Nombre**       | Sistema de pago                                                                                  |
 | **Descripción**  | El comprador realiza el pago del vehículo seleccionado a través de diferentes métodos de pago.|
 | **Datos entrada**|             |                                                          
