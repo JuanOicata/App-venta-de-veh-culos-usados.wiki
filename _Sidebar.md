@@ -7,4 +7,4 @@
 - [Requerimientos](Requerimientos)
 - [Casos de usos](Casos-de-uso)
 ## Diseño
--[Diagrama casos de uso]
+-[Diagrama casos de uso] (Requerimientos)
