@@ -1,3 +1,5 @@
+**Requerimientos funcionales**
+
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
 | RQ-01 | Los usuarios que hagan ingreso a la app podrán hacer su registro y podrán tanto comprar como vender vehículos, al hacerlo se le solicitarán datos como son: Nombre, Cedula y una contraseña segura de esta manera su perfil quedará creado en la app  | | Usuarios |
