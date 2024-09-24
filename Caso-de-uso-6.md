@@ -1,14 +1,15 @@
+
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Registrar Vehículo para la venta                                                                                    |
-| **Descripción**  |  Permite a un usuario registrar un vehículo para la venta dando la info como Marca, Modelo, Año, Kilometraje, Precio, Descripción, y carga una foto del vehículo.     |
-| **Datos entrada**| Marca, Modelo, Año, Kilometraje, Precio, Descripción, y una foto            |                                                          
+| **Nombre**       | Buscar vehículo por filtro                                                                                     |
+| **Descripción**  | El usuario puede hacer búsqueda de los vehículos por medio de un filtro para dividirlo por las distintas características del vehículo|
+| **Datos entrada**| N/A                                                                              |
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** |El usuario debe estar registrado en la app                                                |                                       
-| **Postcondiciones** |El vehículo estará registrado en la app                                                                 |
+| **Requerimiento base** | RQ-04                                                                                              |
+| **Precondiciones** | N/A                                                                                                    |
+| **Postcondiciones** | El usuario podrá ver las características del vehículo escogidas                                                        |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
@@ -16,13 +17,15 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario vendedor ingresa el vehículo con la información  |        |       
-| 2.El usuario revisa la información, incluyendo características. |3.El usuario selecciona Publicar |
+| 1.El usuario selecciona los atributos que desee en el filtro|        |       
+| 2.El usuario oprime el botón de buscar|3.Se muestran los vehículos que compartan los atributos |
 
 **Excepciones**
 
 | Paso    | Solución|
 |------------------|--------|
 |                  |        |
-|   |  |
+| 1.El usuario selecciona los atributos que desee en el filtro, pero no hay ningún vehículo que comparta los atributos |  |
+| 2.El usuario oprime el botón de buscar|3.Se mostrara un mensaje avisando que no hay un carro con esos atributos |
 
+ 
