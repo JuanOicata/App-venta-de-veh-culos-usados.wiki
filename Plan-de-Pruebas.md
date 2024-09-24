@@ -10,8 +10,8 @@
    **Resultado esperado:** Usuario registrado exitosamente como vendedor. |
 
    **Caso de Prueba 3:** Datos faltantes en el registro |
-   **Datos de entrada:** Campos de registro incompletos.
-   **Resultado esperado:** Mensaje de error indicando que todos los campos son obligatorios.
+   **Datos de entrada:** Campos de registro incompletos. |
+   **Resultado esperado:** Mensaje de error indicando que todos los campos son obligatorios. |
 
    **Caso de Prueba 4:** Contraseña no segura |
    **Datos de entrada:** Contraseña que no cumple con los criterios de seguridad. |
@@ -51,8 +51,8 @@
 **5. Sistema de Pago**
 
    **Caso de Prueba 13:** Pago exitoso
-   **Datos de entrada:** Detalles de pago válidos (tarjeta de crédito/débito, transferencia bancaria, etc.).
-   **Resultado esperado:** Pago procesado exitosamente, notificación enviada al comprador y vendedor.
+   **Datos de entrada:** Detalles de pago válidos (tarjeta de crédito/débito, transferencia bancaria, etc.).|
+   **Resultado esperado:** Pago procesado exitosamente, notificación enviada al comprador y vendedor.|
 
    **Caso de Prueba 14:** Pago fallido. |
    **Datos de entrada:** Detalles de pago inválidos. |
