@@ -1,6 +1,6 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        | Juan/Esteban                                                                                                         |    
 | **Nombre**       | Comprar Vehiculó                                                                                    |
 | **Descripción**  | El usuario puede hacer la adquisición de su vehículo al seleccionar el que desea |
 | **Datos entrada**|             |                                                          
