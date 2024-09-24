@@ -1,4 +1,5 @@
-1. Registro de Usuarios
+
+**1. Registro de Usuarios**
 
     Caso de Prueba 1: Registro exitoso como comprador
         Datos de entrada: Nombre, correo electrónico, número de contacto, dirección y contraseña segura completos.
