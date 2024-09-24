@@ -1,7 +1,7 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        | Juan/Esteban                                                                                                         |    
 | **Nombre**       | Registro de usuarios                                                                                     |
 | **Descripción**  | El usuario puede registrarse ingresando los datos solicitados de usuario tales como: Nombre, Cedula y una contraseña|
 | **Datos entrada**| Nombre, cedula y contraseña                                                                              |
