@@ -10,7 +10,7 @@
 | RQ-06 | Cuando un usuario haya comprado un carro, se le notificara por un mensaje al vendedor de dicho auto  | |Usuarios |
 
 
-No funcionales
+**No funcionales**
 
 | Código  | Descripción                 | Rol | Usuario Funcional | 
 |------------------------|------------------------------| -----| ----------------|
