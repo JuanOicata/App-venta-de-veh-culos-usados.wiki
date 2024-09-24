@@ -1,25 +1,25 @@
 
 **1. Registro de Usuarios**
 
-    **Caso de Prueba 1:** Registro exitoso como comprador
+    Caso de Prueba 1: Registro exitoso como comprador
         Datos de entrada: Nombre, correo electrónico, número de contacto, dirección y contraseña segura completos.
         Resultado esperado: Usuario registrado exitosamente como comprador.
 
-    **Caso de Prueba 2:** Registro exitoso como vendedor
+    Caso de Prueba 2: Registro exitoso como vendedor
         Datos de entrada: Nombre, correo electrónico, número de contacto, dirección y contraseña segura completos.
         Resultado esperado: Usuario registrado exitosamente como vendedor.
 
-    **Caso de Prueba 3:** Datos faltantes en el registro
+    Caso de Prueba 3: Datos faltantes en el registro
         Datos de entrada: Campos de registro incompletos.
         Resultado esperado: Mensaje de error indicando que todos los campos son obligatorios.
 
-    **Caso de Prueba 4:** Contraseña no segura
+    Caso de Prueba 4: Contraseña no segura
         Datos de entrada: Contraseña que no cumple con los criterios de seguridad.
         Resultado esperado: Mensaje de error indicando que la contraseña debe ser segura.
 
 **2. Gestión de Vehículos (Vendedores)**
 
-    **Caso de Prueba 5:** Registro exitoso de un vehículo
+    Caso de Prueba 5: Registro exitoso de un vehículo
         Datos de entrada: Marca, modelo, año de fabricación, kilometraje, precio, descripción detallada y fotos.
         Resultado esperado: Vehículo publicado y visible para todos los usuarios.
 
