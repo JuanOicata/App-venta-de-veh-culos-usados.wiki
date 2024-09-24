@@ -1,7 +1,7 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        |  Juan/Esteban                                                                                                        |    
 | **Nombre**       | Buscar vehículo por filtro                                                                                     |
 | **Descripción**  | El usuario puede hacer búsqueda de los vehículos por medio de un filtro para dividirlo por las distintas características del vehículo|
 | **Datos entrada**| N/A                                                                              |
