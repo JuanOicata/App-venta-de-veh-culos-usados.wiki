@@ -1,7 +1,7 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        |   Juan/Esteban                                                                                                       |    
 | **Nombre**       | Iniciar sesión                                                                                     |
 | **Descripción**  | El usuario podrá iniciar sesión con su usuario y contraseña|
 | **Datos entrada**| Nombre y contraseña                                                                             |
