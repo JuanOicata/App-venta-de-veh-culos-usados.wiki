@@ -3,7 +3,7 @@
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
 | **Nombre**       | Iniciar sesión                                                                                     |
-| **Descripción**  | El usuario podrá iniciar sesión con su cuenta registrada, es decir con su usuario y contraseña|
+| **Descripción**  | El usuario podrá iniciar sesión con su usuario y contraseña|
 | **Datos entrada**| Nombre y contraseña                                                                             |
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
