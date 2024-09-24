@@ -1,15 +1,14 @@
-
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |                                                                                                          |    
-| **Nombre**       | Buscar vehículo por filtro                                                                                     |
-| **Descripción**  | El usuario puede hacer búsqueda de los vehículos por medio de un filtro para dividirlo por las distintas características del vehículo|
-| **Datos entrada**| N/A                                                                              |
+| **Nombre**       | Exploración de Vehículos                                                                                    |
+| **Descripción**  | Los usuarios podrán explorar y buscar vehículos disponibles, en los cuales se verán sus distintas características.|
+| **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
-| **Requerimiento base** | RQ-04                                                                                              |
-| **Precondiciones** | N/A                                                                                                    |
-| **Postcondiciones** | El usuario podrá ver las características del vehículo escogidas                                                        |
+| **Requerimiento base** | RQ-03                                                                                              |
+| **Precondiciones** |El usuario debe estar registrado en la app                                                 |                                       
+| **Postcondiciones** |                                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
@@ -17,15 +16,6 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario selecciona los atributos que desee en el filtro|        |       
-| 2.El usuario oprime el botón de buscar|3.Se muestran los vehículos que compartan los atributos |
+| 1.El usuario podrá visualizar una lista de vehículos con imágenes y detalles. |        |       
+| 2.Puede aplicar filtros por Marca, Modelo, Año, Estado y Rango de Precios. |3.El usuario selecciona el vehículo deseado |                                                                            |
 
-**Excepciones**
-
-| Paso    | Solución|
-|------------------|--------|
-|                  |        |
-| 1.El usuario selecciona los atributos que desee en el filtro, pero no hay ningún vehículo que comparta los atributos |  |
-| 2.El usuario oprime el botón de buscar|3.Se mostrara un mensaje avisando que no hay un carro con esos atributos |
-
- 
