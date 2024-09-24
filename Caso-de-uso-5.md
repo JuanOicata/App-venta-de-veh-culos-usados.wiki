@@ -1,6 +1,6 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |                                                                                                          |    
+| **Autor**        | Juan/Esteban                                                                                                         |    
 | **Nombre**       | Exploración de Vehículos                                                                                    |
 | **Descripción**  | Los usuarios podrán explorar y buscar vehículos disponibles, en los cuales se verán sus distintas características.|
 | **Datos entrada**|             |                                                          
