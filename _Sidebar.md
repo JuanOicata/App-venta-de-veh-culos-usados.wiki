@@ -6,3 +6,4 @@
 ## Analisis
 - [Requerimientos](Requerimientos)
 - [Casos de usos](Casos-de-uso)
+## Diseño
