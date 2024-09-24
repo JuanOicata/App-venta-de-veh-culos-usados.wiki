@@ -17,7 +17,7 @@
         Datos de entrada: Contraseña que no cumple con los criterios de seguridad.
         Resultado esperado: Mensaje de error indicando que la contraseña debe ser segura.
 
-2. Gestión de Vehículos (Vendedores)
+**2. Gestión de Vehículos (Vendedores)**
 
     Caso de Prueba 5: Registro exitoso de un vehículo
         Datos de entrada: Marca, modelo, año de fabricación, kilometraje, precio, descripción detallada y fotos.
@@ -35,7 +35,7 @@
         Datos de entrada: Solicitud de eliminación de un vehículo.
         Resultado esperado: Vehículo eliminado exitosamente.
 
-3. Exploración de Vehículos (Compradores)
+**3. Exploración de Vehículos (Compradores)**
 
     Caso de Prueba 9: Visualización de vehículos disponibles
         Datos de entrada: Acceso a la sección de vehículos.
@@ -49,13 +49,13 @@
         Datos de entrada: Selección de un vehículo específico.
         Resultado esperado: Detalles completos del vehículo, incluidas imágenes y datos del vendedor.
 
-4. Comparación de Vehículos
+**4. Exploracion de Vehículos**
 
-    Caso de Prueba 12: Comparación de vehículos
-        Datos de entrada: Selección de hasta tres vehículos.
-        Resultado esperado: Visualización de diferencias clave entre los vehículos seleccionados.
+    Caso de Prueba 12: Exploracion de vehículos
+        Datos de entrada: Selección los vehículos.
+        Resultado esperado: Visualización de caracteristicas claves entre los vehículos seleccionados.
 
-5. Sistema de Pago
+**5. Sistema de Pago**
 
     Caso de Prueba 13: Pago exitoso
         Datos de entrada: Detalles de pago válidos (tarjeta de crédito/débito, transferencia bancaria, etc.).
@@ -65,12 +65,3 @@
         Datos de entrada: Detalles de pago inválidos.
         Resultado esperado: Mensaje de error indicando que el pago no se pudo procesar.
 
-6. Interacción entre Comprador y Vendedor
-
-    Caso de Prueba 15: Mensajería directa
-        Datos de entrada: Mensaje enviado por el comprador al vendedor.
-        Resultado esperado: Mensaje enviado exitosamente.
-
-    Caso de Prueba 16: Calificación de vendedor
-        Datos de entrada: Calificación y comentarios del comprador.
-        Resultado esperado: Calificación registrada y visible para otros usuarios.
