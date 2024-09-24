@@ -27,13 +27,7 @@
         Datos de entrada: Campos de registro incompletos.
         Resultado esperado: Mensaje de error indicando que todos los campos son obligatorios.
 
-    Caso de Prueba 7: Actualización de vehículo
-        Datos de entrada: Cambios en la información de un vehículo ya registrado.
-        Resultado esperado: Información del vehículo actualizada exitosamente.
 
-    Caso de Prueba 8: Eliminación de vehículo
-        Datos de entrada: Solicitud de eliminación de un vehículo.
-        Resultado esperado: Vehículo eliminado exitosamente.
 
 **3. Exploración de Vehículos (Compradores)**
 
