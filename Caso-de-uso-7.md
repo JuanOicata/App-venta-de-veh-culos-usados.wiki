@@ -6,7 +6,7 @@
 | **Datos entrada**| numero de tarjeta y contraseña            |                                                          
 | **Datos salida** | Notificación de compra            |
 | **Actor**        | Usuario                                                                                                   |
-| **Requerimiento base** | RQ-03                                                                                              |
+| **Requerimiento base** | RQ-05                                                                                              |
 | **Precondiciones** |El usuario debe estar registrado en la app y debe haber seleccionado un vehículo para compra.    |                                                                            
 | **Postcondiciones** |                                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
