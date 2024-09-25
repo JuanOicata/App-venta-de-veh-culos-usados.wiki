@@ -1,10 +1,10 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |   Juan/Esteban                                                                                                       |    
-| **Nombre**       | Iniciar sesión                                                                                     |
-| **Descripción**  | El usuario podrá iniciar sesión con su usuario y contraseña|
-| **Datos entrada**| Nombre y contraseña                                                                             |
+| **Autor**        |   Juan/Esteban                                                                                           |    
+| **Nombre**       | Iniciar sesión                                                                                           |
+| **Descripción**  | El usuario podrá iniciar sesión con su usuario y contraseña                                              |
+| **Datos entrada**| Nombre y contraseña                                                                                      |
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-01                                                                                              |
@@ -18,7 +18,7 @@
 | Actor            | Sistema|
 |------------------|--------|
 |1. El usuario llena el campo de nombre y contraseña|        |       
-|2. El usuario oprime el botón de iniciar sesión |3. Se abre la ventana de compra/venta |
+|2. El usuario oprime el botón de iniciar sesión |3. El sistema verifica las credenciales y permite el acceso. |
 
 **Excepciones**
 
