@@ -7,3 +7,4 @@
 | [CU05](Caso-de-uso-5)  |Editar Informacion del Vehiculo |Alta|
 | [CU06](Caso-de-uso-6)  |Eliminar Vehiculo |Media |
 | [CU07](Caso-de-uso-7)  |Realizar Compra |Media |
+| [CU08](Caso-de-uso-7)  |Actualizar Vehiculos |Media |
