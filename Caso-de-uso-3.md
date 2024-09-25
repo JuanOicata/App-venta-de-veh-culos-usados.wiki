@@ -1,6 +1,6 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Juan/Esteban                                                                                                         |    
+| **Autor**        | Vendedor                                                                                                     |    
 | **Nombre**       | Registrar Vehículo para la venta                                                                                    |
 | **Descripción**  | El vendedor puede registrar un vehículo para ponerlo a la venta dando la info como Marca, Modelo, Año, Kilometraje, Precio, Descripción, y carga una foto del vehículo.     |
 | **Datos entrada**| Marca, Modelo, Año, Kilometraje, Precio, Descripción, y una foto            |                                                          
