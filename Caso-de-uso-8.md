@@ -1,7 +1,7 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        | Juan/Esteban                                                                                             |    
-| **Nombre**       | Realizar Compra                                                                                          |
+| **Nombre**       | Actualizar Inventario                                                                                         |
 | **Descripción**  | Cuando un comprador finaliza la compra de un vehículo, el sistema actualiza automáticamente el inventario de vehículos, eliminando el vehículo comprado de la lista de vehículos disponibles para la venta. |              
 | **Datos entrada**| numero de tarjeta y contraseña                                                                           |                                                          
 | **Datos salida** | Notificación de compra                                                                                   |
