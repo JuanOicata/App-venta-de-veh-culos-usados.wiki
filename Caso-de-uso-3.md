@@ -2,7 +2,7 @@
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        | Juan/Esteban                                                                                                         |    
 | **Nombre**       | Registrar Vehículo para la venta                                                                                    |
-| **Descripción**  |  Permite a un usuario registrar un vehículo para la venta dando la info como Marca, Modelo, Año, Kilometraje, Precio, Descripción, y carga una foto del vehículo.     |
+| **Descripción**  | El vendedor puede registrar un vehículo para ponerlo a la venta dando la info como Marca, Modelo, Año, Kilometraje, Precio, Descripción, y carga una foto del vehículo.     |
 | **Datos entrada**| Marca, Modelo, Año, Kilometraje, Precio, Descripción, y una foto            |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
@@ -16,8 +16,8 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario vendedor ingresa el vehículo con la información  |        |       
-| 2.El usuario revisa la información, incluyendo características. |3.El usuario selecciona Publicar |
+| 1.El vendedor selecciona la opción "Registrar vehículo".  | 3.El sistema valida los datos y registra el vehículo.    |       
+| 2.Introduce la información del vehículo (marca, modelo, año, kilometraje, precio, fotos, etc.). |4.El sistema confirma que el vehículo ha sido publicado para su venta. |
 
 **Excepciones**
 
