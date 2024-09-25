@@ -1,15 +1,15 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        |  Juan/Esteban                                                                                                        |    
-| **Nombre**       | Buscar vehículo por filtro                                                                                     |
-| **Descripción**  | El usuario puede hacer búsqueda de los vehículos por medio de un filtro para dividirlo por las distintas características del vehículo|
-| **Datos entrada**| N/A                                                                              |
-| **Datos salida** | N/A            |
-| **Actor**        | Usuario                                                                                                  |
+| **Autor**        |  Juan/Esteban                                                                                            |    
+| **Nombre**       | Editar informacion del Vehiculo                                                                              |
+| **Descripción**  | El vendedor puede modificar la información de un vehículo que ha registrado.                             |
+| **Datos entrada**| N/A                                                                                                      |
+| **Datos salida** | N/A                                                                                                      |
+| **Actor**        | Vendedor                                                                                                 |
 | **Requerimiento base** | RQ-04                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
-| **Postcondiciones** | El usuario podrá ver las características del vehículo escogidas                                                        |
+| **Postcondiciones** | El usuario podrá ver las características del vehículo escogidas                                       |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
