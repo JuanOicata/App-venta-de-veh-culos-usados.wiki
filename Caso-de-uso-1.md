@@ -1,12 +1,12 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Usuario (Comprador/Vendedor)                                                                             |    
+| **Autor**        | Esteban/Juan                                                                        |    
 | **Nombre**       | Registro de usuarios                                                                                     |
 | **Descripción**  | El usuario puede registrarse ingresando los datos solicitados de usuario seleccionando su rol (comprador o vendedor), tales como: nombre y una contraseña |
 | **Datos entrada**| Nombre y contraseña                                                                              |
 | **Datos salida** | N/A            |
-| **Actor**        | Usuario                                                                                                  |
+| **Actor**        | Usuario (Comprador/Vendedor)                                                                                                      |
 | **Requerimiento base** | RQ-01                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
 | **Postcondiciones** | El usuario podrá ingresar con su cuenta creada                                                        |
