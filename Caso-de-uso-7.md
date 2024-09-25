@@ -2,7 +2,7 @@
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        | Juan/Esteban                                                                                             |    
 | **Nombre**       | Realizar Compra                                                                                          |
-| **Descripción**  | El comprador finaliza la compra de un vehículo a través de la app.                                       |
+| **Descripción**  | El comprador finaliza la compra de un vehículo a través de la app generando una notificación al vendedor y al comprador garantizando su compra exitosa |              
 | **Datos entrada**| numero de tarjeta y contraseña                                                                           |                                                          
 | **Datos salida** | Notificación de compra                                                                                   |
 | **Actor**        | Comprador                                                                                                |
