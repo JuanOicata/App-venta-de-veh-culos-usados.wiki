@@ -1,12 +1,12 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Usuario (Comprador/Vendedor)                                                                             |    
+| **Autor**        | Esteban/Juan                                                                                             |    
 | **Nombre**       | Iniciar sesión                                                                                           |
 | **Descripción**  | El usuario podrá iniciar sesión con su usuario y contraseña                                              |
 | **Datos entrada**| Nombre y contraseña                                                                                      |
 | **Datos salida** | N/A            |
-| **Actor**        | Usuario                                                                                                  |
+| **Actor**        |  Usuario (Comprador/Vendedor)                                                                                                  |
 | **Requerimiento base** | RQ-01                                                                                              |
 | **Precondiciones** | El usuario ya tiene una cuenta en la plataforma.                                                       |
 | **Postcondiciones** | El usuario accede a la plataforma con los permisos correspondientes a su rol (comprador o vendedor).  |                                                  |
