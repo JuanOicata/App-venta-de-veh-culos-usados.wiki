@@ -2,14 +2,14 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
 | **Autor**        |  Juan/Esteban                                                                                            |    
-| **Nombre**       | Editar informacion del Vehiculo                                                                              |
+| **Nombre**       | Editar informacion del Vehiculo                                                                          |
 | **Descripción**  | El vendedor puede modificar la información de un vehículo que ha registrado.                             |
 | **Datos entrada**| N/A                                                                                                      |
 | **Datos salida** | N/A                                                                                                      |
 | **Actor**        | Vendedor                                                                                                 |
 | **Requerimiento base** | RQ-04                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
-| **Postcondiciones** | El usuario podrá ver las características del vehículo escogidas                                       |
+| **Postcondiciones** | La nueva información del vehículo se refleja en la plataforma.                                        |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
@@ -17,8 +17,8 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario selecciona los atributos que desee en el filtro|        |       
-| 2.El usuario oprime el botón de buscar|3.Se muestran los vehículos que compartan los atributos |
+| 1.El vendedor selecciona el vehículo que desea modificar.|        |       
+| 2.Modifica la información que desea (precio, fotos, descripción).|3.El sistema actualiza la información del vehículo. |
 
 **Excepciones**
 
