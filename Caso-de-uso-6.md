@@ -1,14 +1,14 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Juan/Esteban                                                                                                         |    
-| **Nombre**       | Comprar Vehiculó                                                                                    |
-| **Descripción**  | El usuario puede hacer la adquisición de su vehículo al seleccionar el que desea |
+| **Autor**        | Juan/Esteban                                                                                             |    
+| **Nombre**       | Eliminar Vehiculo                                                                                        |
+| **Descripción**  | El vendedor puede eliminar un vehículo previamente registrado de la lista de vehículos a la venta.       |
 | **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
-| **Actor**        | Usuario                                                                                                  |
+| **Actor**        | Vendedor                                                                                                 |
 | **Requerimiento base** | RQ-02                                                                                              |
-| **Precondiciones** |El usuario debe estar registrado en la app                                                |                                       
-| **Postcondiciones** |El usuario adquirirá el vehículo comprado                                                                   |
+| **Precondiciones** |El vendedor ha registrado un vehículo y ha iniciado sesión.                                             |                                       
+| **Postcondiciones** |El vehículo ya no está disponible en la plataforma.                                                    |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
@@ -16,8 +16,8 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario seleccionara el vehículo deseado |        |       
-| 2.El usuario hará clic en el botón de comprar. |3.Se mostrara un mensaje que confirme la compra |
+| 1.El vendedor selecciona el vehículo que desea eliminar. |        |       
+| 2.Confirma la eliminación del vehículo. |3.El sistema elimina el vehículo de la lista de disponibles. |
 
 **Excepciones**
 
