@@ -8,7 +8,7 @@
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-01                                                                                              |
-| **Precondiciones** | Estar registrado                                                                                       |
+| **Precondiciones** | El usuario ya tiene una cuenta en la plataforma.                                                       |
 | **Postcondiciones** | El usuario accede a la plataforma con los permisos correspondientes a su rol (comprador o vendedor).  |                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
