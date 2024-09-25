@@ -1,14 +1,14 @@
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Juan/Esteban                                                                                                         |    
-| **Nombre**       | Ingresar datos de pago                                                                                  |
-| **Descripción**  | El usuario ingresara los datos solicitados para proceder con la compra del vehículo, tales como: numero de tarjeta y contraseña.|
-| **Datos entrada**| numero de tarjeta y contraseña            |                                                          
-| **Datos salida** | Notificación de compra            |
-| **Actor**        | Usuario                                                                                                   |
+| **Autor**        | Juan/Esteban                                                                                             |    
+| **Nombre**       | Realizar Compra                                                                                          |
+| **Descripción**  | El comprador finaliza la compra de un vehículo a través de la app.                                       |
+| **Datos entrada**| numero de tarjeta y contraseña                                                                           |                                                          
+| **Datos salida** | Notificación de compra                                                                                   |
+| **Actor**        | Comprador                                                                                                |
 | **Requerimiento base** | RQ-05                                                                                              |
-| **Precondiciones** |El usuario debe estar registrado en la app y debe haber seleccionado un vehículo para compra.    |                                                                            
-| **Postcondiciones** |                                                                  |
+| **Precondiciones** | El comprador ha seleccionado un vehículo y desea comprarlo.                                            |                                                                            
+| **Postcondiciones** | El vehículo es marcado como vendido, y el vendedor recibe una notificación.                           |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
@@ -16,7 +16,7 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario debe seleccionar el vehiculo. |        |       
-| 2.Se muestran los metodos disponibles de pago y selecciona el desado. |3.Hace la compra del automovil seleccionando el boton comprar.|   
+| 1.El comprador selecciona la opción "Comprar vehículo". |        |       
+| 2.El comprador confirma la compra. |3.El sistema genera la transacción y notifica al vendedor.|   
 
   
