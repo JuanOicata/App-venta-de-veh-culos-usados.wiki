@@ -9,7 +9,7 @@
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-01                                                                                              |
 | **Precondiciones** | Estar registrado                                                                                       |
-| **Postcondiciones** | El usuario podrá ingresar con su cuenta creada                                                        |
+| **Postcondiciones** | El usuario accede a la plataforma con los permisos correspondientes a su rol (comprador o vendedor).  |                                                  |
 | **Mockup**       | N/A (pa´despues)                                                                                         |
 
 **Flujo**
