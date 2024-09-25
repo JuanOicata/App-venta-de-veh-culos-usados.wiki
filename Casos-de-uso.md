@@ -5,6 +5,6 @@
 | [CU03](Caso-de-uso-3)  |Registrar Vehículo para la venta| Alta  |
 | [CU04](Caso-de-uso-4)  |Buscar Vehiculo  |Alta|  
 | [CU05](Caso-de-uso-5)  |Editar Informacion del Vehiculo |Alta|
-| [CU06](Caso-de-uso-6)  |Comprar Vehiculó |Media |
+| [CU06](Caso-de-uso-6)  |Eliminar Vehiculo |Media |
 | [CU07](Caso-de-uso-7)  |Sistema de pago |Media |
 
