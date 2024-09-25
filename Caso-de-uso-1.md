@@ -1,10 +1,10 @@
 
 | Campo            | Información                                                                                              |
 |------------------|----------------------------------------------------------------------------------------------------------|
-| **Autor**        | Juan/Esteban                                                                                                         |    
+| **Autor**        | Usuario (Comprador/Vendedor)                                                                             |    
 | **Nombre**       | Registro de usuarios                                                                                     |
-| **Descripción**  | El usuario puede registrarse ingresando los datos solicitados de usuario tales como: Nombre, Cedula y una contraseña|
-| **Datos entrada**| Nombre, cedula y contraseña                                                                              |
+| **Descripción**  | El usuario puede registrarse ingresando los datos solicitados de usuario seleccionando su rol (comprador o vendedor), tales como: nombre y una contraseña |
+| **Datos entrada**| Nombre y contraseña                                                                              |
 | **Datos salida** | N/A            |
 | **Actor**        | Usuario                                                                                                  |
 | **Requerimiento base** | RQ-01                                                                                              |
@@ -17,8 +17,8 @@
 
 | Actor            | Sistema|
 |------------------|--------|
-| 1.El usuario llena el campo de nombre y contraseña|        |       
-| 2.El usuario oprime el botón de registrar |3.Se guardan los datos y se crea el usuario |
+| 1.El usuario selecciona la opción "Registrar usuario".|       |       
+| 2.Introduce sus datos personales (nombre, contraseña, rol: comprador o vendedor). |3.El sistema valida los datos y crea una cuenta.  |
 
 **Excepciones**
 
