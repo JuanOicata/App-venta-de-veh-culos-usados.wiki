@@ -9,7 +9,7 @@
 | **Requerimiento base** | RQ-02                                                                                              |
 | **Precondiciones** |El usuario debe estar registrado en la app                                                |                                       
 | **Postcondiciones** |El vehículo estará registrado en la app                                                                 |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/3babeb0b-7611-4bef-a89d-a0406cb4f16c)                                                                                        |
 
 **Flujo**
 ---
