@@ -10,7 +10,7 @@
 | **Requerimiento base** | RQ-01                                                                                              |
 | **Precondiciones** | El usuario ya tiene una cuenta en la plataforma.                                                       |
 | **Postcondiciones** | El usuario accede a la plataforma con los permisos correspondientes a su rol (comprador o vendedor).  |                                                  |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/57462300-cce4-4afd-9417-d57bdee9398a)                                                                                        |
 
 **Flujo**
 ---
