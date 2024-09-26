@@ -7,7 +7,7 @@
 | **Datos entrada**| N/A                                                                                                      |
 | **Datos salida** | N/A                                                                                                      |
 | **Actor**        | Vendedor                                                                                                 |
-| **Requerimiento base** | RQ-04                                                                                              |
+| **Requerimiento base** | RQ-07                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
 | **Postcondiciones** | La nueva información del vehículo se refleja en la plataforma.                                        |
 | **Mockup**       | ![image](https://github.com/user-attachments/assets/06b83c7b-f8bf-4774-9538-19a5da557c7b)                                                                                         |
