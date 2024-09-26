@@ -8,7 +8,7 @@
 | RQ-04 | Los usuarios podrán explorar todos los vehículos disponibles con un diseño atractivo que muestre las imágenes y detalles principales de acuerdo a la descripción que haya hecho el vendedor del vehículo. También la app tiene una función de filtro; que si desea utilizarla  puede hacer una búsqueda más a detalle de lo que desea, esta se hará por: Marca, Modelo, Año, Estado, Rango de precios |Juan/Esteban |Usuarios |
 | RQ-05 | Para el sistema de pago, se podrá realizar el pago a través de tarjetas de crédito/débito, posteriormente al realizar la compra del vehículo deseado llegara una notificación tanto al comprador como el vendedor por medio de un mensaje con los todos los detalles de dicha transacción.|Juan/Esteban  |Usuarios |
 | RQ-06 | Cuando un usuario haya comprado un carro, se le notificara por un mensaje al vendedor de dicho auto  | Juan/Esteban |Usuarios |
-| RQ-07 | El usuario vendedor podrá tanto editar la informacion del vehiculo, solo si ha sido publicado por el, ademas de eliminar la pblicacion del mismo | Usuarios |
+| RQ-07 | El usuario vendedor podrá tanto editar la informacion del vehiculo, solo si ha sido publicado por el, ademas de eliminar la pblicacion del mismo | Juan/Esteban |Usuarios |
 
 
 **No funcionales**
