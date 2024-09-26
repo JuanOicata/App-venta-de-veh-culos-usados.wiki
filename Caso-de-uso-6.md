@@ -6,7 +6,7 @@
 | **Datos entrada**|             |                                                          
 | **Datos salida** | N/A            |
 | **Actor**        | Vendedor                                                                                                 |
-| **Requerimiento base** | RQ-02                                                                                              |
+| **Requerimiento base** | RQ-07                                                                                              |
 | **Precondiciones** |El vendedor ha registrado un vehículo y ha iniciado sesión.                                             |                                       
 | **Postcondiciones** |El vehículo ya no está disponible en la plataforma.                                                    |
 | **Mockup**       | ![image](https://github.com/user-attachments/assets/4504852b-3397-4012-b4a1-2cdd5c9853ad)                                                                                         |
