@@ -10,7 +10,7 @@
 | **Requerimiento base** | RQ-01                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
 | **Postcondiciones** | El usuario podrá ingresar con su cuenta creada                                                        |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/c292f290-9b71-40e1-ab24-a8d9fcfd2011)                                                                                         |
 
 **Flujo**
 ---
