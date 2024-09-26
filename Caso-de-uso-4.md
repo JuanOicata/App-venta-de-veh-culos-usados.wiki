@@ -9,7 +9,7 @@
 | **Requerimiento base** | RQ-03                                                                                              |
 | **Precondiciones** | El comprador ha iniciado sesión                                                                        |                                       
 | **Postcondiciones**| El comprador visualiza una lista de vehículos que coinciden con los filtros aplicados.                                                                  |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/2fa60ad4-f031-4100-a8fd-fdef64c83383)                                                                                         |
 
 **Flujo**
 ---
