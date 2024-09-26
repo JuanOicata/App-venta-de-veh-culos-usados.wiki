@@ -9,7 +9,7 @@
 | **Requerimiento base** | RQ-05                                                                                              |
 | **Precondiciones** | El comprador ha seleccionado un vehículo y desea comprarlo.                                            |                                                                            
 | **Postcondiciones** | El vehículo es marcado como vendido, y el vendedor recibe una notificación.                           |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/5cb6cef7-b878-4b65-88b4-e2bd9797e9db)                                                                                         |
 
 **Flujo**
 ---
