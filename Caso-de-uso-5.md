@@ -10,7 +10,7 @@
 | **Requerimiento base** | RQ-04                                                                                              |
 | **Precondiciones** | N/A                                                                                                    |
 | **Postcondiciones** | La nueva información del vehículo se refleja en la plataforma.                                        |
-| **Mockup**       | N/A (pa´despues)                                                                                         |
+| **Mockup**       | ![image](https://github.com/user-attachments/assets/8b9b8c55-5662-4297-9987-bb5260ae13be)                                                                                         |
 
 **Flujo**
 ---
