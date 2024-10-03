@@ -12,4 +12,3 @@
 - [Diagrama de Componentes](Diagrama-de-Componentes)
 ## Pruebas
 - [Plan de Pruebas](Plan-de-Pruebas)
-- [Plan de pruebas en tabla](Plan-de-pruebas-en-tabla)
