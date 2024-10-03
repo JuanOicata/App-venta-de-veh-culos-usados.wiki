@@ -10,5 +10,6 @@
 - [Diagrama casos de uso](Diagrama-casos-de-uso)
 - [Diagrama de Clases (UML)](Diagrama-de-Clases)
 - [Diagrama de Componentes](Diagrama-de-Componentes)
+
 ## Pruebas
 - [Plan de pruebas](https://github.com/user-attachments/files/17251236/Plan.de.pruebas.pdf)
