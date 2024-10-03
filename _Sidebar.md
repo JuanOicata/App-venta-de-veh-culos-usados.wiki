@@ -12,4 +12,4 @@
 - [Diagrama de Componentes](Diagrama-de-Componentes)
 
 ## Pruebas
-- [Plan de pruebas](https://github.com/user-attachments/files/17251236/Plan.de.pruebas.pdf)
+- [Plan de pruebas](Plan-de-pruebas)
