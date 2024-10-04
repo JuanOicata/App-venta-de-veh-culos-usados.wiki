@@ -25,5 +25,5 @@
 | Paso    | Solución|
 |------------------|--------|
 |                  |        |
-| Al seleccionar la opcion de compra y el sistema verificar la información pero detecta que el saldo es insuficiente para completar la transacción | Generara un mensaje avisando del error |
+|1. Al seleccionar la opcion de compra y el sistema verificar la información pero detecta que el saldo es insuficiente para completar la transacción | 1.Generara un mensaje avisando del error |
   
