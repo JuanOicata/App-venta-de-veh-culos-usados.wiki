@@ -19,3 +19,10 @@
 | 1.El comprador selecciona la opción "Buscar vehículo". |        |       
 | 2.Introduce los filtros de búsqueda (marca, modelo, año, precio.). |3.El sistema muestra una lista de vehículos que cumplen con los criterios. |                                                                            |
 
+**Excepciones**
+
+| Paso    | Solución|
+|------------------|--------|
+|                  |        |
+|1.El sistema no encuentra ningún vehículo que cumpla con los criterios de búsqueda definidos por el comprador.  |1. No se muestra ningún vehículo, y el comprador debe ajustar los filtros si desea continuar explorando. |
+
