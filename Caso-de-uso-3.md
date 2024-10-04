@@ -23,5 +23,5 @@
 
 | Paso    | Solución|
 |------------------|--------|
-|                  |        |
+|1. El usuario intenta registrar un vehículo, pero no proporciona algunos de los datos obligatorios (Marca, Modelo, Año, Kilometraje, Precio, Descripción o foto).                 |1. El vehículo no es registrado hasta que se completen todos los campos requeridos.       |
 |   |  |
