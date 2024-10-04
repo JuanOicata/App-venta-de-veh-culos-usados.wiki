@@ -25,6 +25,6 @@
 | Paso    | Solución|
 |------------------|--------|
 |                  |        |
-|  Al intentar registrarse, el usuario esta repetido | Generara un mensaje avisando del error |
+|1. Al intentar registrarse, el usuario esta repetido |1. Generara un mensaje avisando del error |
 
  
