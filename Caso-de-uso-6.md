@@ -24,4 +24,4 @@
 | Paso    | Solución|
 |------------------|--------|
 |1.El sistema no encuentra el vehículo que el vendedor intenta eliminar (puede haber sido previamente eliminado o no registrado correctamente).               |1. El vehículo no es eliminado, y la operación no se completa.        |
-|   |  |
+|2.El sistema detecta que el vehículo que el vendedor intenta eliminar está involucrado en una transacción pendiente (por ejemplo, está en proceso de ser comprado).   |2 El vehículo no es eliminado, y se mantiene en la lista hasta que se finalice o cancele la transacción..  |
