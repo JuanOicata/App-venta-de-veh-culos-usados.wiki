@@ -19,4 +19,11 @@
 | 1.El comprador selecciona la opción "Comprar vehículo". |        |       
 | 2.El comprador confirma la compra. |3.El sistema genera la transacción y notifica al vendedor.|   
 
+
+**Excepciones**
+
+| Paso    | Solución|
+|------------------|--------|
+|                  |        |
+| Al seleccionar la opcion de compra y el sistema verificar la información pero detecta que el saldo es insuficiente para completar la transacción | Generara un mensaje avisando del error |
   
