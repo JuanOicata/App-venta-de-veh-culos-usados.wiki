@@ -23,5 +23,5 @@
 
 | Paso    | Solución|
 |------------------|--------|
-|El sistema no encuentra el vehículo que el vendedor intenta eliminar (puede haber sido previamente eliminado o no registrado correctamente).               |        |
+|1.El sistema no encuentra el vehículo que el vendedor intenta eliminar (puede haber sido previamente eliminado o no registrado correctamente).               |1. El vehículo no es eliminado, y la operación no se completa.        |
 |   |  |
