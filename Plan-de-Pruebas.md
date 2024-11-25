@@ -1,4 +1,6 @@
-[Plan de pruebas - app de venta de vehículos usados](https://github.com/userattachments/files/17895765/Plan.de.pruebas.-.app.de.venta.de.vehiculos.usados.pdf)
+
+[Plan de pruebas - app de venta de vehículos usados](https://github.com/user-attachments/files/17895769/Plan.de.pruebas.-.app.de.venta.de.vehiculos.usados.pdf)
+
 
 
 Este plan de pruebas nos muestra el desarrollo de software que define el enfoque y actividades necesarios para verificar la funcionalidad y calidad de nuestra aplicación. Aqui una plataforma de venta de vehículos, es fundamental garantizar que las funcionalidades , como el registro de usuarios, el manejo de vehículos y las transacciones de compra, se comporten de manera correcta, eficiente y segura. 
